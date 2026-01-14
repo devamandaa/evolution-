@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Evolution Store | Calçados & Masculino</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p>🚚 Frete rápido • 📦 Troca fácil • 💬 Compre pelo WhatsApp</p>
+      <a class="topbar__link" href="#contato">Atendimento</a>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a class="brand" href="#">
+        <span class="brand__mark">E</span>
+        <span class="brand__name">Evolution Store</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <button class="nav__toggle" id="navToggle" aria-label="Abrir menu">☰</button>
+
+        <ul class="nav__list" id="navList">
+          <li><a href="#novidades">Novidades</a></li>
+          <li><a href="#calcados">Calçados</a></li>
+          <li><a href="#roupas">Roupas Masculinas</a></li>
+          <li><a href="#promocoes">Promoções</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="iconbtn" id="openSearch" aria-label="Buscar">🔎</button>
+        <button class="iconbtn" id="openCart" aria-label="Carrinho">
+          🛍️ <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- SEARCH BAR -->
+    <div class="container search" id="searchBox" hidden>
+      <input id="searchInput" type="search" placeholder="Buscar calçados e roupas..." />
+      <button class="btn btn--ghost" id="clearSearch">Limpar</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <h1>Calçados que elevam seu estilo.</h1>
+      <p>Evolution Store: tênis, casual e esportivo — e um toque de moda masculina.</p>
+
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#calcados">Ver Calçados</a>
+        <a class="btn btn--outline" href="#novidades">Novidades</a>
+      </div>
+
+      <div class="hero__chips">
+        <span class="chip">🔥 Lançamentos</span>
+        <span class="chip">👟 Tamanhos 33–44</span>
+        <span class="chip">💳 Pix / Cartão</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section" id="novidades">
+    <div class="container">
+      <div class="section__head">
+        <h2>Novidades</h2>
+        <p>Seleção atualizada para você.</p>
+      </div>
+
+      <div class="grid categories">
+        <a class="cat" href="#calcados">
+          <div class="cat__img"></div>
+          <div class="cat__info">
+            <h3>Calçados</h3>
+            <span>Ver coleção</span>
+          </div>
+        </a>
+
+        <a class="cat" href="#roupas">
+          <div class="cat__img cat__img--2"></div>
+          <div class="cat__info">
+            <h3>Masculino</h3>
+            <span>Ver roupas</span>
+          </div>
+        </a>
+
+        <a class="cat" href="#promocoes">
+          <div class="cat__img cat__img--3"></div>
+          <div class="cat__info">
+            <h3>Promoções</h3>
+            <span>Ofertas</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section" id="calcados">
+    <div class="container">
+      <div class="section__head section__head--row">
+        <div>
+          <h2>Vitrine de Calçados</h2>
+          <p>Escolha por categoria, preço e tamanho.</p>
+        </div>
+
+        <div class="controls">
+          <select id="filterCategory" class="select">
+            <option value="all">Todas categorias</option>
+            <option value="tenis">Tênis</option>
+            <option value="casual">Casual</option>
+            <option value="esportivo">Esportivo</option>
+          </select>
+
+          <select id="sortBy" class="select">
+            <option value="featured">Ordenar: Destaque</option>
+            <option value="price_asc">Menor preço</option>
+            <option value="price_desc">Maior preço</option>
+            <option value="newest">Novidades</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid products" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- MASCULINO -->
+  <section class="section section--alt" id="roupas">
+    <div class="container">
+      <div class="section__head">
+        <h2>Roupas Masculinas</h2>
+        <p>Básicos premium e peças para o dia a dia.</p>
+      </div>
+
+      <div class="grid products" id="mensGrid"></div>
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <section class="section" id="promocoes">
+    <div class="container promo">
+      <div class="promo__card">
+        <h2>Semana Evolution</h2>
+        <p>Descontos em modelos selecionados e combos com roupas masculinas.</p>
+        <a class="btn btn--primary" href="#calcados">Aproveitar</a>
+      </div>
+      <div class="promo__side"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contato">
+    <div class="container footer__grid">
+      <div>
+        <h3>Evolution Store</h3>
+        <p>Calçados e moda masculina com atendimento rápido.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Ajuda</h4>
+        <ul>
+          <li><a href="#">Trocas e devoluções</a></li>
+          <li><a href="#">Frete</a></li>
+          <li><a href="#">Formas de pagamento</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li>📍 Sua cidade/estado</li>
+          <li>🕒 Seg–Sáb: 09h–18h</li>
+          <li>💬 WhatsApp: (xx) xxxxx-xxxx</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <small>© <span id="year"></span> Evolution Store — Todos os direitos reservados.</small>
+      <a href="#topo">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <h3>Seu carrinho</h3>
+        <button class="iconbtn" id="closeCart" aria-label="Fechar">✕</button>
+      </div>
+
+      <div class="drawer__content" id="cartItems"></div>
+
+      <div class="drawer__foot">
+        <div class="totals">
+          <span>Total</span>
+          <strong id="cartTotal">R$ 0,00</strong>
+        </div>
+        <button class="btn btn--primary" id="checkoutWhats">
+          Finalizar no WhatsApp
+        </button>
+        <button class="btn btn--ghost" id="clearCart">Limpar carrinho</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
